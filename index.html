@@ -1,0 +1,1172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>मराठी काळ | Marathi Tenses for the Workplace</title>
+  <!-- Load Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Load Google Fonts: Inter + Noto Sans Devanagari for crisp Marathi script -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'Noto Sans Devanagari', 'system-ui', 'sans-serif'],
+            devanagari: ['Noto Sans Devanagari', 'Inter', 'sans-serif'],
+          },
+          colors: {
+            saffron: {
+              50: '#fff8ed',
+              100: '#ffefd4',
+              200: '#fedba8',
+              400: '#fb9c3c',
+              500: '#f97316',
+              600: '#ea580c',
+              700: '#c2410c',
+            },
+            slateink: {
+              850: '#172033',
+              900: '#0f172a',
+            }
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    body {
+      font-family: 'Inter', 'Noto Sans Devanagari', system-ui, sans-serif;
+    }
+    .devanagari {
+      font-family: 'Noto Sans Devanagari', 'Inter', sans-serif;
+      line-height: 1.5;
+    }
+    /* Smooth tab panel fade-in */
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .animate-fade-in {
+      animation: fadeIn 0.28s ease-out forwards;
+    }
+    /* Hide scrollbar for horizontal tab bar on narrow mobile screens */
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 min-h-screen flex flex-col">
+
+  <!-- Top Navigation & Brand Header -->
+  <header class="bg-indigo-950 text-white shadow-md sticky top-0 z-30 border-b border-indigo-900">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between py-4 gap-3">
+        <!-- Logo & Title -->
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-xl bg-saffron-500 flex items-center justify-center shadow-sm shrink-0">
+            <span class="devanagari text-xl font-bold text-white leading-none">का</span>
+          </div>
+          <div>
+            <h1 class="text-lg sm:text-xl font-bold tracking-tight flex items-center gap-2 flex-wrap">
+              <span>Marathi Tenses</span>
+              <span class="devanagari text-saffron-400 font-semibold text-base sm:text-lg">(काळ)</span>
+            </h1>
+            <p class="text-xs sm:text-sm text-indigo-200">Interactive Workplace Speaking Lab for Adult Learners</p>
+          </div>
+        </div>
+
+        <!-- Subtle Saffron Accent Pill -->
+        <div class="hidden md:flex items-center gap-2 text-xs font-medium bg-indigo-900/70 border border-indigo-700/60 px-3 py-1.5 rounded-full text-indigo-100">
+          <span class="w-2 h-2 rounded-full bg-saffron-400"></span>
+          <span>Spoken Office Marathi • देवनागरी + Transliteration</span>
+        </div>
+      </div>
+
+      <!-- Navigation Tabs -->
+      <nav class="flex space-x-1 sm:space-x-2 overflow-x-auto no-scrollbar pb-0" aria-label="Main Sections">
+        <button data-tab="builder" class="nav-tab whitespace-nowrap px-4 py-2.5 text-sm font-semibold rounded-t-xl border-b-2 transition-colors flex items-center gap-2 border-saffron-500 bg-slate-50 text-indigo-950">
+          <svg class="w-4 h-4 text-saffron-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z"/></svg>
+          <span>Sentence Builder</span>
+        </button>
+        <button data-tab="reference" class="nav-tab whitespace-nowrap px-4 py-2.5 text-sm font-semibold rounded-t-xl border-b-2 transition-colors flex items-center gap-2 border-transparent text-indigo-200 hover:text-white hover:bg-indigo-900/50">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 10h18M3 14h18m-9-4v8m-7 0h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z"/></svg>
+          <span>Tense Reference</span>
+        </button>
+        <button data-tab="scenarios" class="nav-tab whitespace-nowrap px-4 py-2.5 text-sm font-semibold rounded-t-xl border-b-2 transition-colors flex items-center gap-2 border-transparent text-indigo-200 hover:text-white hover:bg-indigo-900/50">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z"/></svg>
+          <span>Office Scenarios</span>
+        </button>
+        <button data-tab="quiz" class="nav-tab whitespace-nowrap px-4 py-2.5 text-sm font-semibold rounded-t-xl border-b-2 transition-colors flex items-center gap-2 border-transparent text-indigo-200 hover:text-white hover:bg-indigo-900/50">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+          <span>Quick Quiz</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Content Container -->
+  <main class="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-8">
+
+    <!-- ==================== TAB 1: SENTENCE BUILDER ==================== -->
+    <section id="tab-builder" class="tab-panel animate-fade-in">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+
+        <!-- Left Controls Panel -->
+        <div class="lg:col-span-5 bg-white rounded-2xl shadow-sm border border-slate-200 p-5 sm:p-6 space-y-6">
+          <div>
+            <h2 class="text-base font-bold text-indigo-950 flex items-center gap-2">
+              <span class="w-1.5 h-5 rounded-full bg-saffron-500"></span>
+              Build Your Office Sentence
+            </h2>
+            <p class="text-xs text-slate-500 mt-1">Select a tense, subject, and workplace action to see accurate Marathi grammar.</p>
+          </div>
+
+          <!-- 1. Tense Selector -->
+          <div>
+            <label class="block text-xs font-semibold uppercase tracking-wider text-slate-500 mb-2">1. Tense (काळ)</label>
+            <div id="tense-options" class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+              <!-- Populated by JS -->
+            </div>
+          </div>
+
+          <!-- 2. Subject / Pronoun Selector -->
+          <div>
+            <label class="block text-xs font-semibold uppercase tracking-wider text-slate-500 mb-2">2. Subject (कर्ता)</label>
+            <div id="subject-options" class="grid grid-cols-3 sm:grid-cols-5 gap-2">
+              <!-- Populated by JS -->
+            </div>
+
+            <!-- Gender Toggle (shown for मी / तुम्ही) -->
+            <div id="gender-toggle-wrap" class="mt-3 p-3 bg-indigo-50/70 rounded-xl border border-indigo-100 flex items-center justify-between gap-2 transition-all">
+              <div class="text-xs text-indigo-900">
+                <span class="font-semibold">Speaker / Listener Gender:</span>
+                <span class="block text-[11px] text-indigo-600">Changes verb ending in Marathi</span>
+              </div>
+              <div class="inline-flex rounded-lg bg-white p-0.5 border border-indigo-200 shadow-sm shrink-0">
+                <button type="button" data-gender="m" class="gender-btn px-3 py-1.5 text-xs font-semibold rounded-md transition-colors bg-indigo-900 text-white">Male</button>
+                <button type="button" data-gender="f" class="gender-btn px-3 py-1.5 text-xs font-semibold rounded-md transition-colors text-slate-600 hover:text-indigo-900">Female</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- 3. Workplace Verb Selector -->
+          <div>
+            <label class="block text-xs font-semibold uppercase tracking-wider text-slate-500 mb-2">3. Workplace Action (क्रियापद)</label>
+            <div id="verb-options" class="grid grid-cols-1 gap-2">
+              <!-- Populated by JS -->
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Output Card -->
+        <div class="lg:col-span-7 space-y-5">
+          <div class="bg-white rounded-2xl shadow-md border border-slate-200 overflow-hidden">
+            <!-- Output Header Bar -->
+            <div class="bg-indigo-900 px-5 py-3 flex items-center justify-between gap-3">
+              <div class="flex items-center gap-2 flex-wrap">
+                <span id="out-tense-badge" class="px-2.5 py-1 rounded-full text-xs font-semibold bg-saffron-500 text-white">
+                  Present Simple
+                </span>
+                <span id="out-time-clue" class="text-xs text-indigo-200 font-medium">
+                  Time clue: रोज (daily)
+                </span>
+              </div>
+              <!-- Listen Button (Web Speech API) -->
+              <div class="relative flex items-center">
+                <button id="btn-speak" type="button" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-indigo-800 hover:bg-indigo-700 text-white text-xs font-semibold transition-colors border border-indigo-700 cursor-pointer" title="Listen to pronunciation">
+                  <svg class="w-4 h-4 text-saffron-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15.536 8.464a5 5 0 010 7.072m2.828-9.9a9 9 0 010 12.728M5.586 15H4a1 1 0 01-1-1v-4a1 1 0 011-1h1.586l4.707-4.707C10.923 3.663 12 4.109 12 5v14c0 .891-1.077 1.337-1.707.707L5.586 15z"/></svg>
+                  <span>Listen</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- TTS Notice (shown only if needed) -->
+            <div id="tts-notice" class="hidden px-5 py-2 bg-amber-50 border-b border-amber-200 text-xs text-amber-800 flex items-center justify-between">
+              <span>Marathi voice is not installed in this browser. Try Google Chrome or Edge, or use the phonetic guide below.</span>
+              <button type="button" onclick="document.getElementById('tts-notice').classList.add('hidden')" class="text-amber-600 hover:text-amber-900 font-bold ml-3">&times;</button>
+            </div>
+
+            <!-- Main Sentence Display -->
+            <div class="p-6 sm:p-8">
+              <!-- Color Legend -->
+              <div class="flex flex-wrap items-center gap-3 text-[11px] font-medium mb-5">
+                <span class="inline-flex items-center gap-1.5 text-indigo-700 bg-indigo-50 px-2 py-0.5 rounded-md border border-indigo-100">
+                  <span class="w-2 h-2 rounded-full bg-indigo-600"></span> Subject (कर्ता)
+                </span>
+                <span class="inline-flex items-center gap-1.5 text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded-md border border-emerald-100">
+                  <span class="w-2 h-2 rounded-full bg-emerald-600"></span> Object / Context (कर्म)
+                </span>
+                <span class="inline-flex items-center gap-1.5 text-saffron-700 bg-saffron-50 px-2 py-0.5 rounded-md border border-saffron-200">
+                  <span class="w-2 h-2 rounded-full bg-saffron-500"></span> Verb + Tense Ending (क्रियापद)
+                </span>
+              </div>
+
+              <!-- Devanagari Sentence -->
+              <div id="out-marathi" class="devanagari text-2xl sm:text-4xl font-bold tracking-tight text-slate-900 mb-3 leading-relaxed">
+                <!-- Populated by JS -->
+              </div>
+
+              <!-- Transliteration -->
+              <div id="out-translit" class="text-base sm:text-lg font-medium text-indigo-700 mb-2">
+                <!-- Populated by JS -->
+              </div>
+
+              <!-- English Translation -->
+              <div id="out-english" class="text-sm sm:text-base text-slate-600 italic border-t border-slate-100 pt-3">
+                <!-- Populated by JS -->
+              </div>
+            </div>
+
+            <!-- Grammar Tip Box -->
+            <div class="bg-slate-50 border-t border-slate-200 px-6 py-4">
+              <div class="flex items-start gap-3">
+                <div class="w-7 h-7 rounded-lg bg-saffron-100 text-saffron-700 flex items-center justify-center shrink-0 mt-0.5 font-bold text-sm">
+                  i
+                </div>
+                <div>
+                  <h3 class="text-xs font-bold uppercase tracking-wider text-slate-700 mb-1">Grammar Tip (व्याकरण टीप)</h3>
+                  <p id="out-tip" class="text-sm text-slate-600 leading-relaxed">
+                    <!-- Populated by JS -->
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Quick Copy / Word Breakdown Card -->
+          <div class="bg-white rounded-2xl border border-slate-200 p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div>
+              <h4 class="text-xs font-bold uppercase tracking-wider text-slate-500 mb-1">Sentence Structure (मराठी वाक्यरचना)</h4>
+              <p class="text-sm text-slate-700 font-medium">
+                Marathi follows <span class="font-bold text-indigo-900">SOV</span> order:
+                <span class="text-indigo-700">Subject</span> + <span class="text-emerald-700">Object</span> + <span class="text-saffron-700">Verb</span>.
+              </p>
+            </div>
+            <button id="btn-copy" type="button" class="inline-flex items-center justify-center gap-2 px-4 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-semibold transition-colors cursor-pointer shrink-0">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"/></svg>
+              <span id="copy-label">Copy Sentence</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 2: TENSE REFERENCE ==================== -->
+    <section id="tab-reference" class="tab-panel hidden animate-fade-in">
+      <div class="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden">
+        <div class="p-5 sm:p-6 border-b border-slate-200 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+          <div>
+            <h2 class="text-lg font-bold text-indigo-950 flex items-center gap-2">
+              <span class="w-1.5 h-5 rounded-full bg-saffron-500"></span>
+              Tense Reference Guide
+            </h2>
+            <p class="text-sm text-slate-500 mt-0.5">
+              Verb conjugation for <span class="devanagari font-semibold text-indigo-900">काम करणे</span> (kām karṇe — <em>to work</em>) across all 4 tenses.
+            </p>
+          </div>
+          <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-indigo-50 text-indigo-800 border border-indigo-100 self-start sm:self-center">
+            Root: कर- (kar-)
+          </span>
+        </div>
+
+        <div class="overflow-x-auto">
+          <table class="w-full text-left border-collapse min-w-[780px]">
+            <thead>
+              <tr class="bg-indigo-950 text-white text-xs uppercase tracking-wider">
+                <th class="py-3.5 px-4 font-semibold w-44">Subject (कर्ता)</th>
+                <th class="py-3.5 px-4 font-semibold">
+                  Present Simple<br/>
+                  <span class="devanagari text-saffron-300 font-normal text-xs normal-case">साधा वर्तमानकाळ (रोज)</span>
+                </th>
+                <th class="py-3.5 px-4 font-semibold">
+                  Present Continuous<br/>
+                  <span class="devanagari text-saffron-300 font-normal text-xs normal-case">चालू वर्तमानकाळ (आता)</span>
+                </th>
+                <th class="py-3.5 px-4 font-semibold">
+                  Past Simple<br/>
+                  <span class="devanagari text-saffron-300 font-normal text-xs normal-case">साधा भूतकाळ (काल)</span>
+                </th>
+                <th class="py-3.5 px-4 font-semibold">
+                  Future Simple<br/>
+                  <span class="devanagari text-saffron-300 font-normal text-xs normal-case">साधा भविष्यकाळ (उद्या)</span>
+                </th>
+              </tr>
+            </thead>
+            <tbody id="reference-tbody" class="divide-y divide-slate-200 text-sm">
+              <!-- Populated by JS -->
+            </tbody>
+          </table>
+        </div>
+
+        <div class="bg-slate-50 p-4 sm:p-5 border-t border-slate-200 text-xs sm:text-sm text-slate-600 flex flex-col sm:flex-row gap-3 sm:items-center">
+          <span class="font-bold text-saffron-700 bg-saffron-50 border border-saffron-200 px-2.5 py-1 rounded-md shrink-0">Key Pattern</span>
+          <p>
+            In Marathi <strong>Simple Past</strong> with transitive verbs (like <span class="devanagari">काम करणे</span> — <em>to do work</em>), the subject takes <span class="devanagari font-semibold text-indigo-800">-ने</span> (e.g., <span class="devanagari font-semibold">मी, तुम्ही, त्याने</span>) and the verb agrees with the <em>object</em> (<span class="devanagari">काम</span> is neuter singular → <span class="devanagari font-semibold text-saffron-700">केलं</span>).
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 3: OFFICE SCENARIOS ==================== -->
+    <section id="tab-scenarios" class="tab-panel hidden animate-fade-in">
+      <div class="mb-5">
+        <h2 class="text-lg font-bold text-indigo-950 flex items-center gap-2">
+          <span class="w-1.5 h-5 rounded-full bg-saffron-500"></span>
+          Office Scenarios (Mini Dialogues)
+        </h2>
+        <p class="text-sm text-slate-500 mt-0.5">Practical workplace conversations showing how Marathi tenses mix naturally in daily meetings.</p>
+      </div>
+
+      <div id="scenarios-grid" class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+        <!-- Populated by JS -->
+      </div>
+    </section>
+
+    <!-- ==================== TAB 4: QUICK QUIZ ==================== -->
+    <section id="tab-quiz" class="tab-panel hidden animate-fade-in">
+      <div class="max-w-3xl mx-auto">
+        <!-- Score Header -->
+        <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-4 sm:p-5 mb-6 flex flex-wrap items-center justify-between gap-4">
+          <div>
+            <h2 class="text-lg font-bold text-indigo-950 flex items-center gap-2">
+              <span class="w-1.5 h-5 rounded-full bg-saffron-500"></span>
+              Quick Practice Quiz
+            </h2>
+            <p class="text-xs sm:text-sm text-slate-500">Choose the correct Marathi verb form based on the time clue.</p>
+          </div>
+          <div class="flex items-center gap-3">
+            <div class="px-4 py-2 rounded-xl bg-indigo-50 border border-indigo-100 text-center">
+              <span class="block text-[10px] uppercase font-bold tracking-wider text-indigo-500">Score</span>
+              <span id="quiz-score" class="text-lg font-bold text-indigo-950">0 / 6</span>
+            </div>
+            <button id="btn-reset-quiz" type="button" class="px-4 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-semibold transition-colors cursor-pointer">
+              Reset Quiz
+            </button>
+          </div>
+        </div>
+
+        <!-- Quiz Questions Container -->
+        <div id="quiz-container" class="space-y-4">
+          <!-- Populated by JS -->
+        </div>
+
+        <!-- Completion Banner -->
+        <div id="quiz-complete-banner" class="hidden mt-6 bg-indigo-950 text-white rounded-2xl p-6 text-center shadow-lg">
+          <div class="w-12 h-12 rounded-full bg-saffron-500 text-white flex items-center justify-center mx-auto mb-3 text-xl font-bold">
+            ✓
+          </div>
+          <h3 class="text-xl font-bold mb-1">छान! (Great Job!)</h3>
+          <p id="quiz-complete-text" class="text-indigo-200 text-sm mb-4">You completed all 6 workplace tense questions.</p>
+          <button type="button" onclick="resetQuiz()" class="px-5 py-2.5 rounded-xl bg-saffron-500 hover:bg-saffron-600 text-white text-sm font-semibold transition-colors cursor-pointer">
+            Practice Again
+          </button>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-white border-t border-slate-200 py-4 mt-8">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-slate-500">
+      <span>Marathi Speaking Class • Workplace Tenses (काळ) Interactive Guide</span>
+      <span class="devanagari">सराव करा, आत्मविश्वासाने मराठी बोला! (Practice & speak Marathi with confidence!)</span>
+    </div>
+  </footer>
+
+  <script>
+    /* =====================================================================
+       1. DATA: Tenses, Subjects, Workplace Verbs, Reference, Scenarios, Quiz
+       ===================================================================== */
+
+    const TENSES = [
+      { id: 'present_simple', label: 'Present Simple', marathi: 'साधा वर्तमानकाळ', clue: 'रोज (daily)', clueEn: 'daily' },
+      { id: 'present_cont', label: 'Present Continuous', marathi: 'चालू वर्तमानकाळ', clue: 'आता (right now)', clueEn: 'right now' },
+      { id: 'past_simple', label: 'Past Simple', marathi: 'साधा भूतकाळ', clue: 'काल (yesterday)', clueEn: 'yesterday' },
+      { id: 'future_simple', label: 'Future Simple', marathi: 'साधा भविष्यकाळ', clue: 'उद्या (tomorrow)', clueEn: 'tomorrow' }
+    ];
+
+    const SUBJECTS = [
+      { id: 'mi', mr: 'मी', tr: 'Mī', en: 'I', hasGender: true },
+      { id: 'tumhi', mr: 'तुम्ही', tr: 'Tumhī', en: 'You (formal)', hasGender: true },
+      { id: 'aamhi', mr: 'आम्ही', tr: 'Āmhī', en: 'We', hasGender: false },
+      { id: 'to', mr: 'तो', tr: 'To', en: 'He', hasGender: false },
+      { id: 'ti', mr: 'ती', tr: 'Tī', en: 'She', hasGender: false }
+    ];
+
+    /* Accurate spoken workplace Marathi conjugations */
+    const VERBS = [
+      {
+        id: 'pathavne',
+        infinitive: 'पाठवणे',
+        tr: 'pāṭhavaṇe',
+        en: 'to send',
+        objMr: 'ईमेल',
+        objTr: 'īmel',
+        objEn: 'an email',
+        engVerb: { present_simple: 'send', present_simple_3: 'sends', present_cont: 'sending', past_simple: 'sent', future_simple: 'will send' },
+        forms: {
+          present_simple: {
+            mi_m: { vMr: 'पाठवतो', vTr: 'pāṭhavato', tip: 'For "मी" (male), Present Simple ends in -तो (-to).' },
+            mi_f: { vMr: 'पाठवते', vTr: 'pāṭhavate', tip: 'For "मी" (female), Present Simple ends in -ते (-te).' },
+            tumhi_m: { vMr: 'पाठवता', vTr: 'pāṭhavatā', tip: 'For formal "तुम्ही", Present Simple ends in -ता (-tā) regardless of gender.' },
+            tumhi_f: { vMr: 'पाठवता', vTr: 'pāṭhavatā', tip: 'For formal "तुम्ही", Present Simple ends in -ता (-tā) regardless of gender.' },
+            aamhi: { vMr: 'पाठवतो', vTr: 'pāṭhavato', tip: 'For "आम्ही" (we), Present Simple ends in -तो (-to).' },
+            to: { vMr: 'पाठवतो', vTr: 'pāṭhavato', tip: 'For "तो" (he), Present Simple ends in -तो (-to).' },
+            ti: { vMr: 'पाठवते', vTr: 'pāṭhavate', tip: 'For "ती" (she), Present Simple ends in -ते (-te).' }
+          },
+          present_cont: {
+            mi_m: { vMr: 'पाठवत आहे', vTr: 'pāṭhavat āhe', tip: 'Present Continuous uses verb stem + -त (-t) + आहे (āhe).' },
+            mi_f: { vMr: 'पाठवत आहे', vTr: 'pāṭhavat āhe', tip: 'Present Continuous uses verb stem + -त (-t) + आहे (āhe).' },
+            tumhi_m: { vMr: 'पाठवत आहात', vTr: 'pāṭhavat āhāt', tip: 'With formal "तुम्ही", use the auxiliary आहात (āhāt).' },
+            tumhi_f: { vMr: 'पाठवत आहात', vTr: 'pāṭhavat āhāt', tip: 'With formal "तुम्ही", use the auxiliary आहात (āhāt).' },
+            aamhi: { vMr: 'पाठवत आहोत', vTr: 'pāṭhavat āhot', tip: 'With "आम्ही" (we), use the auxiliary आहोत (āhot).' },
+            to: { vMr: 'पाठवत आहे', vTr: 'pāṭhavat āhe', tip: 'With "तो" (he), use verb stem + -त + आहे (āhe).' },
+            ti: { vMr: 'पाठवत आहे', vTr: 'pāṭhavat āhe', tip: 'With "ती" (she), use verb stem + -त + आहे (āhe).' }
+          },
+          past_simple: {
+            mi_m: { sMr: 'मी', sTr: 'Mī', vMr: 'पाठवला', vTr: 'pāṭhavalā', tip: 'Transitive past: "ईमेल" (email) is masculine singular, so the verb ends in -ला (-lā).' },
+            mi_f: { sMr: 'मी', sTr: 'Mī', vMr: 'पाठवला', vTr: 'pāṭhavalā', tip: 'Transitive past: even for a female speaker, the verb agrees with "ईमेल" (masc. sg.) → पाठवला.' },
+            tumhi_m: { sMr: 'तुम्ही', sTr: 'Tumhī', vMr: 'पाठवला', vTr: 'pāṭhavalā', tip: 'Transitive past: agrees with the masculine object "ईमेल" → पाठवला.' },
+            tumhi_f: { sMr: 'तुम्ही', sTr: 'Tumhī', vMr: 'पाठवला', vTr: 'pāṭhavalā', tip: 'Transitive past: agrees with the masculine object "ईमेल" → पाठवला.' },
+            aamhi: { sMr: 'आम्ही', sTr: 'Āmhī', vMr: 'पाठवला', vTr: 'pāṭhavalā', tip: 'Transitive past: agrees with "ईमेल" (masc. sg.) → पाठवला.' },
+            to: { sMr: 'त्याने', sTr: 'Tyāne', vMr: 'पाठवला', vTr: 'pāṭhavalā', tip: 'In transitive past tense, "तो" becomes "त्याने" (tyāne), and verb agrees with "ईमेल" → पाठवला.' },
+            ti: { sMr: 'तिने', sTr: 'Tine', vMr: 'पाठवला', vTr: 'pāṭhavalā', tip: 'In transitive past tense, "ती" becomes "तिने" (tine), and verb agrees with "ईमेल" → पाठवला.' }
+          },
+          future_simple: {
+            mi_m: { vMr: 'पाठवेन', vTr: 'pāṭhaven', tip: 'For "मी", Future Simple ends in -एन / -ईन (-en / -īn).' },
+            mi_f: { vMr: 'पाठवेन', vTr: 'pāṭhaven', tip: 'Future Simple does not change for gender with "मी".' },
+            tumhi_m: { vMr: 'पाठवाल', vTr: 'pāṭhavāl', tip: 'For formal "तुम्ही", Future Simple ends in -आल (-āl).' },
+            tumhi_f: { vMr: 'पाठवाल', vTr: 'pāṭhavāl', tip: 'For formal "तुम्ही", Future Simple ends in -आल (-āl).' },
+            aamhi: { vMr: 'पाठवू', vTr: 'pāṭhavū', tip: 'For "आम्ही" (we), Future Simple ends in -ऊ (-ū).' },
+            to: { vMr: 'पाठवेल', vTr: 'pāṭhavel', tip: 'For "तो" (he), Future Simple ends in -एल / -ईल (-el / -īl).' },
+            ti: { vMr: 'पाठवेल', vTr: 'pāṭhavel', tip: 'For "ती" (she), Future Simple ends in -एल / -ईल (-el / -īl).' }
+          }
+        }
+      },
+      {
+        id: 'tayar',
+        infinitive: 'तयार करणे',
+        tr: 'tayār karṇe',
+        en: 'to prepare',
+        objMr: 'प्रेझेंटेशन',
+        objTr: 'prejhenṭeśan',
+        objEn: 'a presentation',
+        engVerb: { present_simple: 'prepare', present_simple_3: 'prepares', present_cont: 'preparing', past_simple: 'prepared', future_simple: 'will prepare' },
+        forms: {
+          present_simple: {
+            mi_m: { vMr: 'तयार करतो', vTr: 'tayār karto', tip: 'Root कर- (kar-) + -तो (-to) for male "मी".' },
+            mi_f: { vMr: 'तयार करते', vTr: 'tayār karte', tip: 'Root कर- (kar-) + -ते (-te) for female "मी".' },
+            tumhi_m: { vMr: 'तयार करता', vTr: 'tayār kartā', tip: 'Root कर- (kar-) + -ता (-tā) for formal "तुम्ही".' },
+            tumhi_f: { vMr: 'तयार करता', vTr: 'tayār kartā', tip: 'Root कर- (kar-) + -ता (-tā) for formal "तुम्ही".' },
+            aamhi: { vMr: 'तयार करतो', vTr: 'tayār karto', tip: 'Root कर- (kar-) + -तो (-to) for "आम्ही".' },
+            to: { vMr: 'तयार करतो', vTr: 'tayār karto', tip: 'Root कर- (kar-) + -तो (-to) for "तो".' },
+            ti: { vMr: 'तयार करते', vTr: 'tayār karte', tip: 'Root कर- (kar-) + -ते (-te) for "ती".' }
+          },
+          present_cont: {
+            mi_m: { vMr: 'तयार करत आहे', vTr: 'tayār karat āhe', tip: 'Stem करत + आहे (āhe) for ongoing action.' },
+            mi_f: { vMr: 'तयार करत आहे', vTr: 'tayār karat āhe', tip: 'Stem करत + आहे (āhe) for ongoing action.' },
+            tumhi_m: { vMr: 'तयार करत आहात', vTr: 'tayār karat āhāt', tip: 'Use आहात (āhāt) with formal "तुम्ही".' },
+            tumhi_f: { vMr: 'तयार करत आहात', vTr: 'tayār karat āhāt', tip: 'Use आहात (āhāt) with formal "तुम्ही".' },
+            aamhi: { vMr: 'तयार करत आहोत', vTr: 'tayār karat āhot', tip: 'Use आहोत (āhot) with "आम्ही".' },
+            to: { vMr: 'तयार करत आहे', vTr: 'tayār karat āhe', tip: 'Stem करत + आहे (āhe).' },
+            ti: { vMr: 'तयार करत आहे', vTr: 'tayār karat āhe', tip: 'Stem करत + आहे (āhe).' }
+          },
+          past_simple: {
+            mi_m: { sMr: 'मी', sTr: 'Mī', vMr: 'तयार केलं', vTr: 'tayār kela', tip: '"प्रेझेंटेशन" is treated as neuter singular → केलं (kela / kele).' },
+            mi_f: { sMr: 'मी', sTr: 'Mī', vMr: 'तयार केलं', vTr: 'tayār kela', tip: 'Agrees with neuter object "प्रेझेंटेशन" → केलं (kela).' },
+            tumhi_m: { sMr: 'तुम्ही', sTr: 'Tumhī', vMr: 'तयार केलं', vTr: 'tayār kela', tip: 'Agrees with neuter object "प्रेझेंटेशन" → केलं (kela).' },
+            tumhi_f: { sMr: 'तुम्ही', sTr: 'Tumhī', vMr: 'तयार केलं', vTr: 'tayār kela', tip: 'Agrees with neuter object "प्रेझेंटेशन" → केलं (kela).' },
+            aamhi: { sMr: 'आम्ही', sTr: 'Āmhī', vMr: 'तयार केलं', vTr: 'tayār kela', tip: 'Agrees with neuter object "प्रेझेंटेशन" → केलं (kela).' },
+            to: { sMr: 'त्याने', sTr: 'Tyāne', vMr: 'तयार केलं', vTr: 'tayār kela', tip: '"तो" changes to "त्याने" (tyāne) in transitive past tense.' },
+            ti: { sMr: 'तिने', sTr: 'Tine', vMr: 'तयार केलं', vTr: 'tayār kela', tip: '"ती" changes to "तिने" (tine) in transitive past tense.' }
+          },
+          future_simple: {
+            mi_m: { vMr: 'तयार करेन', vTr: 'tayār karen', tip: 'कर- + -एन (-en) for "मी".' },
+            mi_f: { vMr: 'तयार करेन', vTr: 'tayār karen', tip: 'Same form for male & female with "मी".' },
+            tumhi_m: { vMr: 'तयार कराल', vTr: 'tayār karāl', tip: 'कर- + -आल (-āl) for "तुम्ही".' },
+            tumhi_f: { vMr: 'तयार कराल', vTr: 'tayār karāl', tip: 'कर- + -आल (-āl) for "तुम्ही".' },
+            aamhi: { vMr: 'तयार करू', vTr: 'tayār karū', tip: 'कर- + -ऊ (-ū) for "आम्ही".' },
+            to: { vMr: 'तयार करेल', vTr: 'tayār karel', tip: 'कर- + -एल (-el) for "तो".' },
+            ti: { vMr: 'तयार करेल', vTr: 'tayār karel', tip: 'कर- + -एल (-el) for "ती".' }
+          }
+        }
+      },
+      {
+        id: 'kam',
+        infinitive: 'काम करणे',
+        tr: 'kām karṇe',
+        en: 'to work',
+        objMr: 'ऑफिसमध्ये',
+        objTr: 'ôphismadhye',
+        objEn: 'in the office',
+        engVerb: { present_simple: 'work', present_simple_3: 'works', present_cont: 'working', past_simple: 'worked', future_simple: 'will work' },
+        forms: {
+          present_simple: {
+            mi_m: { vMr: 'काम करतो', vTr: 'kām karto', tip: 'Male speaker uses -तो (-to).' },
+            mi_f: { vMr: 'काम करते', vTr: 'kām karte', tip: 'Female speaker uses -ते (-te).' },
+            tumhi_m: { vMr: 'काम करता', vTr: 'kām kartā', tip: 'Formal "तुम्ही" takes -ता (-tā).' },
+            tumhi_f: { vMr: 'काम करता', vTr: 'kām kartā', tip: 'Formal "तुम्ही" takes -ता (-tā).' },
+            aamhi: { vMr: 'काम करतो', vTr: 'kām karto', tip: '"आम्ही" takes -तो (-to).' },
+            to: { vMr: 'काम करतो', vTr: 'kām karto', tip: '"तो" takes -तो (-to).' },
+            ti: { vMr: 'काम करते', vTr: 'kām karte', tip: '"ती" takes -ते (-te).' }
+          },
+          present_cont: {
+            mi_m: { vMr: 'काम करत आहे', vTr: 'kām karat āhe', tip: 'Ongoing action: काम करत + आहे.' },
+            mi_f: { vMr: 'काम करत आहे', vTr: 'kām karat āhe', tip: 'Ongoing action: काम करत + आहे.' },
+            tumhi_m: { vMr: 'काम करत आहात', vTr: 'kām karat āhāt', tip: 'Use आहात (āhāt) for "तुम्ही".' },
+            tumhi_f: { vMr: 'काम करत आहात', vTr: 'kām karat āhāt', tip: 'Use आहात (āhāt) for "तुम्ही".' },
+            aamhi: { vMr: 'काम करत आहोत', vTr: 'kām karat āhot', tip: 'Use आहोत (āhot) for "आम्ही".' },
+            to: { vMr: 'काम करत आहे', vTr: 'kām karat āhe', tip: 'Ongoing action: काम करत + आहे.' },
+            ti: { vMr: 'काम करत आहे', vTr: 'kām karat āhe', tip: 'Ongoing action: काम करत + आहे.' }
+          },
+          past_simple: {
+            mi_m: { sMr: 'मी', sTr: 'Mī', vMr: 'काम केलं', vTr: 'kām kela', tip: '"काम" (work) is neuter singular → केलं (spoken) / केले (written).' },
+            mi_f: { sMr: 'मी', sTr: 'Mī', vMr: 'काम केलं', vTr: 'kām kela', tip: 'Verb agrees with neuter "काम" → केलं.' },
+            tumhi_m: { sMr: 'तुम्ही', sTr: 'Tumhī', vMr: 'काम केलं', vTr: 'kām kela', tip: 'Verb agrees with neuter "काम" → केलं.' },
+            tumhi_f: { sMr: 'तुम्ही', sTr: 'Tumhī', vMr: 'काम केलं', vTr: 'kām kela', tip: 'Verb agrees with neuter "काम" → केलं.' },
+            aamhi: { sMr: 'आम्ही', sTr: 'Āmhī', vMr: 'काम केलं', vTr: 'kām kela', tip: 'Verb agrees with neuter "काम" → केलं.' },
+            to: { sMr: 'त्याने', sTr: 'Tyāne', vMr: 'काम केलं', vTr: 'kām kela', tip: '"तो" → "त्याने" in transitive past tense.' },
+            ti: { sMr: 'तिने', sTr: 'Tine', vMr: 'काम केलं', vTr: 'kām kela', tip: '"ती" → "तिने" in transitive past tense.' }
+          },
+          future_simple: {
+            mi_m: { vMr: 'काम करेन', vTr: 'kām karen', tip: '"मी" future ending is -एन (-en).' },
+            mi_f: { vMr: 'काम करेन', vTr: 'kām karen', tip: '"मी" future ending is -एन (-en).' },
+            tumhi_m: { vMr: 'काम कराल', vTr: 'kām karāl', tip: '"तुम्ही" future ending is -आल (-āl).' },
+            tumhi_f: { vMr: 'काम कराल', vTr: 'kām karāl', tip: '"तुम्ही" future ending is -आल (-āl).' },
+            aamhi: { vMr: 'काम करू', vTr: 'kām karū', tip: '"आम्ही" future ending is -ऊ (-ū).' },
+            to: { vMr: 'काम करेल', vTr: 'kām karel', tip: '"तो" future ending is -एल (-el).' },
+            ti: { vMr: 'काम करेल', vTr: 'kām karel', tip: '"ती" future ending is -एल (-el).' }
+          }
+        }
+      },
+      {
+        id: 'bolne',
+        infinitive: 'बोलणे',
+        tr: 'bolṇe',
+        en: 'to speak',
+        objMr: 'मॅनेजरशी',
+        objTr: 'mênejarśī',
+        objEn: 'with the manager',
+        engVerb: { present_simple: 'speak', present_simple_3: 'speaks', present_cont: 'speaking', past_simple: 'spoke', future_simple: 'will speak' },
+        forms: {
+          present_simple: {
+            mi_m: { vMr: 'बोलतो', vTr: 'bolto', tip: 'Intransitive verb बोलणे: male "मी" ends in -तो (-to).' },
+            mi_f: { vMr: 'बोलते', vTr: 'bolte', tip: 'Intransitive verb बोलणे: female "मी" ends in -ते (-te).' },
+            tumhi_m: { vMr: 'बोलता', vTr: 'boltā', tip: 'Formal "तुम्ही" ends in -ता (-tā).' },
+            tumhi_f: { vMr: 'बोलता', vTr: 'boltā', tip: 'Formal "तुम्ही" ends in -ता (-tā).' },
+            aamhi: { vMr: 'बोलतो', vTr: 'bolto', tip: '"आम्ही" ends in -तो (-to).' },
+            to: { vMr: 'बोलतो', vTr: 'bolto', tip: '"तो" ends in -तो (-to).' },
+            ti: { vMr: 'बोलते', vTr: 'bolte', tip: '"ती" ends in -ते (-te).' }
+          },
+          present_cont: {
+            mi_m: { vMr: 'बोलत आहे', vTr: 'bolat āhe', tip: 'Stem बोलत + आहे (āhe).' },
+            mi_f: { vMr: 'बोलत आहे', vTr: 'bolat āhe', tip: 'Stem बोलत + आहे (āhe).' },
+            tumhi_m: { vMr: 'बोलत आहात', vTr: 'bolat āhāt', tip: 'Use आहात (āhāt) with "तुम्ही".' },
+            tumhi_f: { vMr: 'बोलत आहात', vTr: 'bolat āhāt', tip: 'Use आहात (āhāt) with "तुम्ही".' },
+            aamhi: { vMr: 'बोलत आहोत', vTr: 'bolat āhot', tip: 'Use आहोत (āhot) with "आम्ही".' },
+            to: { vMr: 'बोलत आहे', vTr: 'bolat āhe', tip: 'Stem बोलत + आहे (āhe).' },
+            ti: { vMr: 'बोलत आहे', vTr: 'bolat āhe', tip: 'Stem बोलत + आहे (āhe).' }
+          },
+          past_simple: {
+            mi_m: { vMr: 'बोललो', vTr: 'bollo', tip: 'बोलणे agrees with the speaker: male "मी" ends in -लो (-lo).' },
+            mi_f: { vMr: 'बोलले', vTr: 'bolle', tip: 'बोलणे agrees with the speaker: female "मी" ends in -ले (-le).' },
+            tumhi_m: { vMr: 'बोललात', vTr: 'bollāt', tip: 'Formal "तुम्ही" takes -लात (-lāt) in Past Simple.' },
+            tumhi_f: { vMr: 'बोललात', vTr: 'bollāt', tip: 'Formal "तुम्ही" takes -लात (-lāt) in Past Simple.' },
+            aamhi: { vMr: 'बोललो', vTr: 'bollo', tip: '"आम्ही" takes -लो (-lo).' },
+            to: { vMr: 'बोलला', vTr: 'bollā', tip: '"तो" (he) takes -ला (-lā).' },
+            ti: { vMr: 'बोलली', vTr: 'bollī', tip: '"ती" (she) takes -ली (-lī).' }
+          },
+          future_simple: {
+            mi_m: { vMr: 'बोलेन', vTr: 'bolen', tip: 'Future ending -एन (-en) for "मी".' },
+            mi_f: { vMr: 'बोलेन', vTr: 'bolen', tip: 'Future ending -एन (-en) for "मी".' },
+            tumhi_m: { vMr: 'बोलाल', vTr: 'bolāl', tip: 'Future ending -आल (-āl) for "तुम्ही".' },
+            tumhi_f: { vMr: 'बोलाल', vTr: 'bolāl', tip: 'Future ending -आल (-āl) for "तुम्ही".' },
+            aamhi: { vMr: 'बोलू', vTr: 'bolū', tip: 'Future ending -ऊ (-ū) for "आम्ही".' },
+            to: { vMr: 'बोलेल', vTr: 'bolel', tip: 'Future ending -एल (-el) for "तो".' },
+            ti: { vMr: 'बोलेल', vTr: 'bolel', tip: 'Future ending -एल (-el) for "ती".' }
+          }
+        }
+      },
+      {
+        id: 'tapasne',
+        infinitive: 'तपासणे',
+        tr: 'tapāsṇe',
+        en: 'to check / review',
+        objMr: 'फाईल',
+        objTr: 'phāīl',
+        objEn: 'the file',
+        engVerb: { present_simple: 'check', present_simple_3: 'checks', present_cont: 'checking', past_simple: 'checked', future_simple: 'will check' },
+        forms: {
+          present_simple: {
+            mi_m: { vMr: 'तपासतो', vTr: 'tapāsto', tip: 'Male "मी" uses -तो (-to).' },
+            mi_f: { vMr: 'तपासते', vTr: 'tapāste', tip: 'Female "मी" uses -ते (-te).' },
+            tumhi_m: { vMr: 'तपासता', vTr: 'tapāstā', tip: 'Formal "तुम्ही" uses -ता (-tā).' },
+            tumhi_f: { vMr: 'तपासता', vTr: 'tapāstā', tip: 'Formal "तुम्ही" uses -ता (-tā).' },
+            aamhi: { vMr: 'तपासतो', vTr: 'tapāsto', tip: '"आम्ही" uses -तो (-to).' },
+            to: { vMr: 'तपासतो', vTr: 'tapāsto', tip: '"तो" uses -तो (-to).' },
+            ti: { vMr: 'तपासते', vTr: 'tapāste', tip: '"ती" uses -ते (-te).' }
+          },
+          present_cont: {
+            mi_m: { vMr: 'तपासत आहे', vTr: 'tapāsat āhe', tip: 'Ongoing action: तपासत + आहे.' },
+            mi_f: { vMr: 'तपासत आहे', vTr: 'tapāsat āhe', tip: 'Ongoing action: तपासत + आहे.' },
+            tumhi_m: { vMr: 'तपासत आहात', vTr: 'tapāsat āhāt', tip: 'Use आहात (āhāt) with "तुम्ही".' },
+            tumhi_f: { vMr: 'तपासत आहात', vTr: 'tapāsat āhāt', tip: 'Use आहात (āhāt) with "तुम्ही".' },
+            aamhi: { vMr: 'तपासत आहोत', vTr: 'tapāsat āhot', tip: 'Use आहोत (āhot) with "आम्ही".' },
+            to: { vMr: 'तपासत आहे', vTr: 'tapāsat āhe', tip: 'Ongoing action: तपासत + आहे.' },
+            ti: { vMr: 'तपासत आहे', vTr: 'tapāsat āhe', tip: 'Ongoing action: तपासत + आहे.' }
+          },
+          past_simple: {
+            mi_m: { sMr: 'मी', sTr: 'Mī', vMr: 'तपासली', vTr: 'tapāslī', tip: 'Transitive past: "फाईल" (file) is feminine singular, so the verb ends in -ली (-lī).' },
+            mi_f: { sMr: 'मी', sTr: 'Mī', vMr: 'तपासली', vTr: 'tapāslī', tip: 'Agrees with feminine object "फाईल" → तपासली.' },
+            tumhi_m: { sMr: 'तुम्ही', sTr: 'Tumhī', vMr: 'तपासली', vTr: 'tapāslī', tip: 'Agrees with feminine object "फाईल" → तपासली.' },
+            tumhi_f: { sMr: 'तुम्ही', sTr: 'Tumhī', vMr: 'तपासली', vTr: 'tapāslī', tip: 'Agrees with feminine object "फाईल" → तपासली.' },
+            aamhi: { sMr: 'आम्ही', sTr: 'Āmhī', vMr: 'तपासली', vTr: 'tapāslī', tip: 'Agrees with feminine object "फाईल" → तपासली.' },
+            to: { sMr: 'त्याने', sTr: 'Tyāne', vMr: 'तपासली', vTr: 'tapāslī', tip: '"तो" → "त्याने" and verb agrees with "फाईल" (fem.) → तपासली.' },
+            ti: { sMr: 'तिने', sTr: 'Tine', vMr: 'तपासली', vTr: 'tapāslī', tip: '"ती" → "तिने" and verb agrees with "फाईल" (fem.) → तपासली.' }
+          },
+          future_simple: {
+            mi_m: { vMr: 'तपासेन', vTr: 'tapāsen', tip: 'Future ending -एन (-en) for "मी".' },
+            mi_f: { vMr: 'तपासेन', vTr: 'tapāsen', tip: 'Future ending -एन (-en) for "मी".' },
+            tumhi_m: { vMr: 'तपासाल', vTr: 'tapāsāl', tip: 'Future ending -आल (-āl) for "तुम्ही".' },
+            tumhi_f: { vMr: 'तपासाल', vTr: 'tapāsāl', tip: 'Future ending -आल (-āl) for "तुम्ही".' },
+            aamhi: { vMr: 'तपासू', vTr: 'tapāsū', tip: 'Future ending -ऊ (-ū) for "आम्ही".' },
+            to: { vMr: 'तपासेल', vTr: 'tapāsel', tip: 'Future ending -एल (-el) for "तो".' },
+            ti: { vMr: 'तपासेल', vTr: 'tapāsel', tip: 'Future ending -एल (-el) for "ती".' }
+          }
+        }
+      },
+      {
+        id: 'bhetne',
+        infinitive: 'भेटणे',
+        tr: 'bheṭṇe',
+        en: 'to meet',
+        objMr: 'क्लायंटला',
+        objTr: 'klāyanṭlā',
+        objEn: 'the client',
+        engVerb: { present_simple: 'meet', present_simple_3: 'meets', present_cont: 'meeting', past_simple: 'met', future_simple: 'will meet' },
+        forms: {
+          present_simple: {
+            mi_m: { vMr: 'भेटतो', vTr: 'bheṭto', tip: 'Male "मी" ends in -तो (-to).' },
+            mi_f: { vMr: 'भेटते', vTr: 'bheṭte', tip: 'Female "मी" ends in -ते (-te).' },
+            tumhi_m: { vMr: 'भेटता', vTr: 'bheṭtā', tip: 'Formal "तुम्ही" ends in -ता (-tā).' },
+            tumhi_f: { vMr: 'भेटता', vTr: 'bheṭtā', tip: 'Formal "तुम्ही" ends in -ता (-tā).' },
+            aamhi: { vMr: 'भेटतो', vTr: 'bheṭto', tip: '"आम्ही" ends in -तो (-to).' },
+            to: { vMr: 'भेटतो', vTr: 'bheṭto', tip: '"तो" ends in -तो (-to).' },
+            ti: { vMr: 'भेटते', vTr: 'bheṭte', tip: '"ती" ends in -ते (-te).' }
+          },
+          present_cont: {
+            mi_m: { vMr: 'भेटत आहे', vTr: 'bheṭat āhe', tip: 'Ongoing action: भेटत + आहे.' },
+            mi_f: { vMr: 'भेटत आहे', vTr: 'bheṭat āhe', tip: 'Ongoing action: भेटत + आहे.' },
+            tumhi_m: { vMr: 'भेटत आहात', vTr: 'bheṭat āhāt', tip: 'Use आहात (āhāt) with "तुम्ही".' },
+            tumhi_f: { vMr: 'भेटत आहात', vTr: 'bheṭat āhāt', tip: 'Use आहात (āhāt) with "तुम्ही".' },
+            aamhi: { vMr: 'भेटत आहोत', vTr: 'bheṭat āhot', tip: 'Use आहोत (āhot) with "आम्ही".' },
+            to: { vMr: 'भेटत आहे', vTr: 'bheṭat āhe', tip: 'Ongoing action: भेटत + आहे.' },
+            ti: { vMr: 'भेटत आहे', vTr: 'bheṭat āhe', tip: 'Ongoing action: भेटत + आहे.' }
+          },
+          past_simple: {
+            mi_m: { vMr: 'भेटलो', vTr: 'bheṭlo', tip: 'भेटणे agrees with the speaker: male "मी" → भेटलो.' },
+            mi_f: { vMr: 'भेटले', vTr: 'bheṭle', tip: 'भेटणे agrees with the speaker: female "मी" → भेटले.' },
+            tumhi_m: { vMr: 'भेटलात', vTr: 'bheṭlāt', tip: 'Formal "तुम्ही" takes -लात (-lāt).' },
+            tumhi_f: { vMr: 'भेटलात', vTr: 'bheṭlāt', tip: 'Formal "तुम्ही" takes -लात (-lāt).' },
+            aamhi: { vMr: 'भेटलो', vTr: 'bheṭlo', tip: '"आम्ही" takes -लो (-lo).' },
+            to: { vMr: 'भेटला', vTr: 'bheṭlā', tip: '"तो" takes -ला (-lā).' },
+            ti: { vMr: 'भेटली', vTr: 'bheṭlī', tip: '"ती" takes -ली (-lī).' }
+          },
+          future_simple: {
+            mi_m: { vMr: 'भेटेन', vTr: 'bheṭen', tip: 'Future ending -एन (-en) for "मी".' },
+            mi_f: { vMr: 'भेटेन', vTr: 'bheṭen', tip: 'Future ending -एन (-en) for "मी".' },
+            tumhi_m: { vMr: 'भेटाल', vTr: 'bheṭāl', tip: 'Future ending -आल (-āl) for "तुम्ही".' },
+            tumhi_f: { vMr: 'भेटाल', vTr: 'bheṭāl', tip: 'Future ending -आल (-āl) for "तुम्ही".' },
+            aamhi: { vMr: 'भेटू', vTr: 'bheṭū', tip: 'Future ending -ऊ (-ū) for "आम्ही".' },
+            to: { vMr: 'भेटेल', vTr: 'bheṭel', tip: 'Future ending -एल (-el) for "तो".' },
+            ti: { vMr: 'भेटेल', vTr: 'bheṭel', tip: 'Future ending -एल (-el) for "ती".' }
+          }
+        }
+      }
+    ];
+
+    const REFERENCE_ROWS = [
+      { subj: 'मी (Male)', subEn: 'I (M)', ps: ['काम करतो', 'kām karto'], pc: ['काम करत आहे', 'kām karat āhe'], past: ['काम केलं', 'kām kela'], fut: ['काम करेन', 'kām karen'] },
+      { subj: 'मी (Female)', subEn: 'I (F)', ps: ['काम करते', 'kām karte'], pc: ['काम करत आहे', 'kām karat āhe'], past: ['काम केलं', 'kām kela'], fut: ['काम करेन', 'kām karen'] },
+      { subj: 'तुम्ही (Formal)', subEn: 'You', ps: ['काम करता', 'kām kartā'], pc: ['काम करत आहात', 'kām karat āhāt'], past: ['काम केलं', 'kām kela'], fut: ['काम कराल', 'kām karāl'] },
+      { subj: 'आम्ही', subEn: 'We', ps: ['काम करतो', 'kām karto'], pc: ['काम करत आहोत', 'kām karat āhot'], past: ['काम केलं', 'kām kela'], fut: ['काम करू', 'kām karū'] },
+      { subj: 'तो', subEn: 'He', ps: ['काम करतो', 'kām karto'], pc: ['काम करत आहे', 'kām karat āhe'], past: ['काम केलं', 'kām kela (त्याने)'], fut: ['काम करेल', 'kām karel'] },
+      { subj: 'ती', subEn: 'She', ps: ['काम करते', 'kām karte'], pc: ['काम करत आहे', 'kām karat āhe'], past: ['काम केलं', 'kām kela (तिने)'], fut: ['काम करेल', 'kām karel'] }
+    ];
+
+    const SCENARIOS = [
+      {
+        title: 'Morning Standup / Status Update',
+        subtitle: 'Team sync at 9:30 AM',
+        lines: [
+          { speaker: 'Rohan', mr: 'मी काल फाईल तपासली.', tr: 'Mī kāl phāīl tapāslī.', en: 'I checked the file yesterday.', tense: 'Past Simple', color: 'bg-purple-100 text-purple-800' },
+          { speaker: 'Priya', mr: 'आता मी प्रेझेंटेशन तयार करत आहे.', tr: 'Ātā mī prejhenṭeśan tayār karat āhe.', en: 'Right now I am preparing the presentation.', tense: 'Present Continuous', color: 'bg-emerald-100 text-emerald-800' },
+          { speaker: 'Rohan', mr: 'छान! आम्ही ११ वाजता मॅनेजरशी बोलू.', tr: 'Chān! Āmhī 11 vājtā mênejarśī bolū.', en: 'Great! We will speak with the manager at 11.', tense: 'Future Simple', color: 'bg-saffron-100 text-saffron-800' }
+        ]
+      },
+      {
+        title: 'Sending a Report',
+        subtitle: 'Checking in with a colleague',
+        lines: [
+          { speaker: 'Amit', mr: 'तुम्ही रोज हा ईमेल पाठवता का?', tr: 'Tumhī roj hā īmel pāṭhavatā kā?', en: 'Do you send this email daily?', tense: 'Present Simple', color: 'bg-indigo-100 text-indigo-800' },
+          { speaker: 'Sneha', mr: 'हो, मी रोज संध्याकाळी पाठवते.', tr: 'Ho, mī roj sandhyākāḷī pāṭhavate.', en: 'Yes, I send it every evening.', tense: 'Present Simple', color: 'bg-indigo-100 text-indigo-800' },
+          { speaker: 'Amit', mr: 'ठीक आहे, मी आज थोड्या वेळाने पाठवेन.', tr: 'Ṭhīk āhe, mī āj thoḍyā veḷāne pāṭhaven.', en: 'Okay, I will send it in a little while today.', tense: 'Future Simple', color: 'bg-saffron-100 text-saffron-800' }
+        ]
+      },
+      {
+        title: 'Scheduling a Client Meeting',
+        subtitle: 'Coordinating with leadership',
+        lines: [
+          { speaker: 'Neha', mr: 'ती काल क्लायंटला भेटली.', tr: 'Tī kāl klāyanṭlā bheṭlī.', en: 'She met the client yesterday.', tense: 'Past Simple', color: 'bg-purple-100 text-purple-800' },
+          { speaker: 'Vikram', mr: 'तुम्ही आता ऑफिसमध्ये काम करत आहात का?', tr: 'Tumhī ātā ôphismadhye kām karat āhāt kā?', en: 'Are you working in the office right now?', tense: 'Present Continuous', color: 'bg-emerald-100 text-emerald-800' },
+          { speaker: 'Neha', mr: 'हो, आणि मी उद्या सकाळी तुम्हाला भेटेन.', tr: 'Ho, āṇi mī udyā sakāḷī tumhālā bheṭen.', en: 'Yes, and I will meet you tomorrow morning.', tense: 'Future Simple', color: 'bg-saffron-100 text-saffron-800' }
+        ]
+      }
+    ];
+
+    const QUIZ_QUESTIONS = [
+      {
+        q: 'मी रोज सकाळी ईमेल ________ . (Male speaker — "daily")',
+        en: 'I send an email every morning.',
+        options: ['पाठवतो', 'पाठवला', 'पाठवेन'],
+        correct: 0,
+        explanation: 'The clue "रोज" (daily) signals Present Simple. For a male speaker ("मी"), the ending is -तो → पाठवतो.'
+      },
+      {
+        q: 'आम्ही आता ऑफिसमध्ये काम ________ . ("right now")',
+        en: 'We are working in the office right now.',
+        options: ['करू', 'करत आहोत', 'केलं'],
+        correct: 1,
+        explanation: '"आता" (right now) signals Present Continuous. With "आम्ही", use करत आहोत.'
+      },
+      {
+        q: 'ती काल मॅनेजरशी ________ . ("yesterday")',
+        en: 'She spoke with the manager yesterday.',
+        options: ['बोलते', 'बोलेल', 'बोलली'],
+        correct: 2,
+        explanation: '"काल" (yesterday) signals Past Simple. For "ती" (she), बोलणे becomes बोलली.'
+      },
+      {
+        q: 'उद्या मी क्लायंटला ________ . ("tomorrow")',
+        en: 'Tomorrow I will meet the client.',
+        options: ['भेटेन', 'भेटतो', 'भेटलो'],
+        correct: 0,
+        explanation: '"उद्या" (tomorrow) signals Future Simple. For "मी", the ending is -एन → भेटेन.'
+      },
+      {
+        q: 'त्याने काल फाईल ________ . ("yesterday")',
+        en: 'He checked the file yesterday.',
+        options: ['तपासतो', 'तपासली', 'तपासेल'],
+        correct: 1,
+        explanation: 'In transitive Past Simple, the verb agrees with "फाईल" (feminine singular) → तपासली.'
+      },
+      {
+        q: 'तुम्ही रोज प्रेझेंटेशन तयार ________ का? ("daily")',
+        en: 'Do you prepare the presentation daily?',
+        options: ['करता', 'कराल', 'केलं'],
+        correct: 0,
+        explanation: '"रोज" (daily) signals Present Simple. Formal "तुम्ही" always takes -ता → करता.'
+      }
+    ];
+
+    /* =====================================================================
+       2. STATE
+       ===================================================================== */
+    const state = {
+      tenseId: 'present_simple',
+      subjectId: 'mi',
+      gender: 'm',
+      verbId: 'pathavne',
+      quizAnswers: {} // { questionIdx: chosenOptionIdx }
+    };
+
+    /* =====================================================================
+       3. INITIALIZATION & TAB SWITCHING
+       ===================================================================== */
+    document.addEventListener('DOMContentLoaded', () => {
+      setupTabs();
+      renderBuilderControls();
+      updateBuilderOutput();
+      renderReferenceTable();
+      renderScenarios();
+      renderQuiz();
+
+      document.getElementById('btn-speak').addEventListener('click', speakCurrentSentence);
+      document.getElementById('btn-copy').addEventListener('click', copyCurrentSentence);
+      document.getElementById('btn-reset-quiz').addEventListener('click', resetQuiz);
+
+      document.querySelectorAll('.gender-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.gender = btn.dataset.gender;
+          updateGenderButtons();
+          updateBuilderOutput();
+        });
+      });
+    });
+
+    function setupTabs() {
+      const tabs = document.querySelectorAll('.nav-tab');
+      const panels = document.querySelectorAll('.tab-panel');
+      tabs.forEach(tab => {
+        tab.addEventListener('click', () => {
+          const target = tab.dataset.tab;
+          tabs.forEach(t => {
+            t.classList.remove('border-saffron-500', 'bg-slate-50', 'text-indigo-950');
+            t.classList.add('border-transparent', 'text-indigo-200');
+          });
+          tab.classList.add('border-saffron-500', 'bg-slate-50', 'text-indigo-950');
+          tab.classList.remove('border-transparent', 'text-indigo-200');
+
+          panels.forEach(p => p.classList.add('hidden'));
+          const activePanel = document.getElementById(`tab-${target}`);
+          activePanel.classList.remove('hidden');
+          activePanel.classList.remove('animate-fade-in');
+          void activePanel.offsetWidth; // trigger reflow for smooth animation
+          activePanel.classList.add('animate-fade-in');
+        });
+      });
+    }
+
+    /* =====================================================================
+       4. SENTENCE BUILDER RENDERING
+       ===================================================================== */
+    function renderBuilderControls() {
+      // Tenses
+      const tenseEl = document.getElementById('tense-options');
+      tenseEl.innerHTML = TENSES.map(t => `
+        <button type="button" data-tense="${t.id}"
+          class="tense-btn text-left p-2.5 rounded-xl border transition-all cursor-pointer ${
+            state.tenseId === t.id
+              ? 'border-indigo-900 bg-indigo-900 text-white shadow-sm'
+              : 'border-slate-200 bg-white text-slate-700 hover:border-indigo-300 hover:bg-indigo-50/40'
+          }">
+          <span class="block text-xs font-bold">${t.label}</span>
+          <span class="devanagari block text-[11px] ${state.tenseId === t.id ? 'text-saffron-300' : 'text-slate-500'}">${t.marathi}</span>
+        </button>
+      `).join('');
+
+      tenseEl.querySelectorAll('.tense-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.tenseId = btn.dataset.tense;
+          renderBuilderControls();
+          updateBuilderOutput();
+        });
+      });
+
+      // Subjects
+      const subjEl = document.getElementById('subject-options');
+      subjEl.innerHTML = SUBJECTS.map(s => `
+        <button type="button" data-subject="${s.id}"
+          class="subject-btn flex flex-col items-center justify-center p-2 rounded-xl border transition-all cursor-pointer ${
+            state.subjectId === s.id
+              ? 'border-indigo-900 bg-indigo-900 text-white shadow-sm'
+              : 'border-slate-200 bg-white text-slate-700 hover:border-indigo-300 hover:bg-indigo-50/40'
+          }">
+          <span class="devanagari text-sm font-bold leading-snug">${s.mr}</span>
+          <span class="text-[10px] ${state.subjectId === s.id ? 'text-indigo-200' : 'text-slate-500'}">${s.en.split(' ')[0]}</span>
+        </button>
+      `).join('');
+
+      subjEl.querySelectorAll('.subject-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.subjectId = btn.dataset.subject;
+          renderBuilderControls();
+          updateBuilderOutput();
+        });
+      });
+
+      // Show/Hide Gender Toggle
+      const currentSubj = SUBJECTS.find(s => s.id === state.subjectId);
+      const genderWrap = document.getElementById('gender-toggle-wrap');
+      if (currentSubj && currentSubj.hasGender) {
+        genderWrap.classList.remove('opacity-40', 'pointer-events-none');
+      } else {
+        genderWrap.classList.add('opacity-40', 'pointer-events-none');
+      }
+      updateGenderButtons();
+
+      // Verbs
+      const verbEl = document.getElementById('verb-options');
+      verbEl.innerHTML = VERBS.map(v => `
+        <button type="button" data-verb="${v.id}"
+          class="verb-btn w-full flex items-center justify-between px-3.5 py-2.5 rounded-xl border transition-all cursor-pointer text-left ${
+            state.verbId === v.id
+              ? 'border-saffron-500 bg-saffron-50 text-indigo-950 shadow-sm'
+              : 'border-slate-200 bg-white text-slate-700 hover:border-saffron-300 hover:bg-slate-50'
+          }">
+          <div>
+            <span class="devanagari font-bold text-sm">${v.infinitive}</span>
+            <span class="text-xs text-slate-500 ml-1.5">(${v.en})</span>
+          </div>
+          <span class="devanagari text-xs font-medium px-2 py-0.5 rounded-md ${
+            state.verbId === v.id ? 'bg-saffron-200/70 text-saffron-900' : 'bg-slate-100 text-slate-600'
+          }">${v.objMr}</span>
+        </button>
+      `).join('');
+
+      verbEl.querySelectorAll('.verb-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.verbId = btn.dataset.verb;
+          renderBuilderControls();
+          updateBuilderOutput();
+        });
+      });
+    }
+
+    function updateGenderButtons() {
+      document.querySelectorAll('.gender-btn').forEach(btn => {
+        if (btn.dataset.gender === state.gender) {
+          btn.classList.add('bg-indigo-900', 'text-white');
+          btn.classList.remove('text-slate-600');
+        } else {
+          btn.classList.remove('bg-indigo-900', 'text-white');
+          btn.classList.add('text-slate-600');
+        }
+      });
+    }
+
+    function updateBuilderOutput() {
+      const tense = TENSES.find(t => t.id === state.tenseId);
+      const subj = SUBJECTS.find(s => s.id === state.subjectId);
+      const verb = VERBS.find(v => v.id === state.verbId);
+
+      const formKey = subj.hasGender ? `${subj.id}_${state.gender}` : subj.id;
+      const form = verb.forms[tense.id][formKey];
+
+      const displaySubjMr = form.sMr || subj.mr;
+      const displaySubjTr = form.sTr || subj.tr;
+
+      document.getElementById('out-tense-badge').textContent = `${tense.label} • ${tense.marathi}`;
+      document.getElementById('out-time-clue').textContent = `Time clue: ${tense.clue}`;
+
+      document.getElementById('out-marathi').innerHTML = `
+        <span class="text-indigo-700">${displaySubjMr}</span>
+        <span class="text-emerald-700 mx-1">${verb.objMr}</span>
+        <span class="text-saffron-600">${form.vMr}</span><span class="text-slate-400">.</span>
+      `;
+
+      document.getElementById('out-translit').innerHTML = `
+        <span class="text-indigo-700 font-semibold">${displaySubjTr}</span>
+        <span class="text-emerald-700 mx-1">${verb.objTr}</span>
+        <span class="text-saffron-700 font-semibold">${form.vTr}</span>.
+      `;
+
+      document.getElementById('out-english').textContent = buildEnglishSentence(subj, verb, tense);
+      document.getElementById('out-tip').textContent = form.tip;
+    }
+
+    function buildEnglishSentence(subj, verb, tense) {
+      const isThirdSg = subj.id === 'to' || subj.id === 'ti';
+      const subjEn = subj.id === 'tumhi' ? 'You' : subj.en;
+      if (tense.id === 'present_simple') {
+        return `"${subjEn} ${isThirdSg ? verb.engVerb.present_simple_3 : verb.engVerb.present_simple} ${verb.objEn} (${tense.clueEn})."`;
+      }
+      if (tense.id === 'present_cont') {
+        const be = subj.id === 'mi' ? 'am' : (isThirdSg ? 'is' : 'are');
+        return `"${subjEn} ${be} ${verb.engVerb.present_cont} ${verb.objEn} (${tense.clueEn})."`;
+      }
+      if (tense.id === 'past_simple') {
+        return `"${subjEn} ${verb.engVerb.past_simple} ${verb.objEn} (${tense.clueEn})."`;
+      }
+      return `"${subjEn} ${verb.engVerb.future_simple} ${verb.objEn} (${tense.clueEn})."`;
+    }
+
+    /* Web Speech API with graceful fallback */
+    function speakCurrentSentence() {
+      const notice = document.getElementById('tts-notice');
+      if (!('speechSynthesis' in window)) {
+        notice.classList.remove('hidden');
+        return;
+      }
+      const text = document.getElementById('out-marathi').innerText.trim();
+      const voices = window.speechSynthesis.getVoices();
+      const mrVoice = voices.find(v => v.lang.toLowerCase().includes('mr'));
+
+      window.speechSynthesis.cancel();
+      const utter = new SpeechSynthesisUtterance(text);
+      utter.lang = 'mr-IN';
+      if (mrVoice) {
+        utter.voice = mrVoice;
+        notice.classList.add('hidden');
+      } else {
+        notice.classList.remove('hidden');
+      }
+      utter.rate = 0.88;
+      window.speechSynthesis.speak(utter);
+    }
+
+    /* Safe Clipboard Copy using execCommand */
+    function copyCurrentSentence() {
+      const mrText = document.getElementById('out-marathi').innerText.trim();
+      const trText = document.getElementById('out-translit').innerText.trim();
+      const fullText = `${mrText} (${trText})`;
+
+      const ta = document.createElement('textarea');
+      ta.value = fullText;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand('copy');
+        const lbl = document.getElementById('copy-label');
+        lbl.textContent = 'Copied!';
+        setTimeout(() => { lbl.textContent = 'Copy Sentence'; }, 1600);
+      } catch (err) {
+        console.warn('Copy failed:', err);
+      }
+      document.body.removeChild(ta);
+    }
+
+    /* =====================================================================
+       5. TENSE REFERENCE TABLE
+       ===================================================================== */
+    function renderReferenceTable() {
+      const tbody = document.getElementById('reference-tbody');
+      tbody.innerHTML = REFERENCE_ROWS.map((r, idx) => `
+        <tr class="${idx % 2 === 0 ? 'bg-white' : 'bg-slate-50/70'} hover:bg-indigo-50/40 transition-colors">
+          <td class="py-3.5 px-4 border-r border-slate-100">
+            <span class="devanagari font-bold text-indigo-950 block">${r.subj}</span>
+            <span class="text-xs text-slate-500">${r.subEn}</span>
+          </td>
+          <td class="py-3.5 px-4">
+            <span class="devanagari font-semibold text-slate-900 block">${r.ps[0]}</span>
+            <span class="text-xs text-slate-500">${r.ps[1]}</span>
+          </td>
+          <td class="py-3.5 px-4">
+            <span class="devanagari font-semibold text-slate-900 block">${r.pc[0]}</span>
+            <span class="text-xs text-slate-500">${r.pc[1]}</span>
+          </td>
+          <td class="py-3.5 px-4">
+            <span class="devanagari font-semibold text-slate-900 block">${r.past[0]}</span>
+            <span class="text-xs text-slate-500">${r.past[1]}</span>
+          </td>
+          <td class="py-3.5 px-4">
+            <span class="devanagari font-semibold text-slate-900 block">${r.fut[0]}</span>
+            <span class="text-xs text-slate-500">${r.fut[1]}</span>
+          </td>
+        </tr>
+      `).join('');
+    }
+
+    /* =====================================================================
+       6. OFFICE SCENARIOS
+       ===================================================================== */
+    function renderScenarios() {
+      const grid = document.getElementById('scenarios-grid');
+      grid.innerHTML = SCENARIOS.map((sc, i) => `
+        <div class="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden flex flex-col">
+          <div class="bg-indigo-900 px-5 py-4 text-white">
+            <span class="text-[11px] font-bold uppercase tracking-wider text-saffron-400">Scenario ${i + 1}</span>
+            <h3 class="text-base font-bold mt-0.5">${sc.title}</h3>
+            <p class="text-xs text-indigo-200">${sc.subtitle}</p>
+          </div>
+          <div class="p-5 space-y-4 flex-1">
+            ${sc.lines.map(line => `
+              <div class="border-l-2 border-indigo-200 pl-3.5 py-0.5">
+                <div class="flex items-center justify-between gap-2 mb-1 flex-wrap">
+                  <span class="text-xs font-bold text-indigo-950">${line.speaker}</span>
+                  <span class="text-[10px] font-semibold px-2 py-0.5 rounded-full ${line.color}">${line.tense}</span>
+                </div>
+                <p class="devanagari text-base font-semibold text-slate-900">${line.mr}</p>
+                <p class="text-xs text-indigo-700 font-medium">${line.tr}</p>
+                <p class="text-xs text-slate-500 italic mt-0.5">"${line.en}"</p>
+              </div>
+            `).join('')}
+          </div>
+        </div>
+      `).join('');
+    }
+
+    /* =====================================================================
+       7. QUICK PRACTICE QUIZ
+       ===================================================================== */
+    function renderQuiz() {
+      const container = document.getElementById('quiz-container');
+      container.innerHTML = QUIZ_QUESTIONS.map((item, qIdx) => {
+        const chosen = state.quizAnswers[qIdx];
+        const isAnswered = chosen !== undefined;
+        const isCorrect = chosen === item.correct;
+
+        return `
+          <div class="bg-white rounded-2xl shadow-sm border ${isAnswered ? (isCorrect ? 'border-emerald-300' : 'border-rose-300') : 'border-slate-200'} p-5 transition-all">
+            <div class="flex items-start gap-3 mb-4">
+              <span class="w-7 h-7 rounded-lg bg-indigo-100 text-indigo-900 font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">${qIdx + 1}</span>
+              <div>
+                <p class="devanagari text-base sm:text-lg font-bold text-slate-900">${item.q}</p>
+                <p class="text-xs text-slate-500 italic mt-0.5">${item.en}</p>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5 ml-0 sm:ml-10">
+              ${item.options.map((opt, oIdx) => {
+                let btnClass = 'border-slate-200 bg-slate-50 hover:bg-indigo-50 hover:border-indigo-300 text-slate-800';
+                if (isAnswered) {
+                  if (oIdx === item.correct) {
+                    btnClass = 'border-emerald-500 bg-emerald-50 text-emerald-900 font-bold';
+                  } else if (oIdx === chosen) {
+                    btnClass = 'border-rose-400 bg-rose-50 text-rose-900';
+                  } else {
+                    btnClass = 'border-slate-100 bg-slate-50 text-slate-400 opacity-70';
+                  }
+                }
+                return `
+                  <button type="button" ${isAnswered ? 'disabled' : ''} onclick="answerQuiz(${qIdx}, ${oIdx})"
+                    class="devanagari px-4 py-2.5 rounded-xl border text-sm font-medium transition-all ${isAnswered ? 'cursor-default' : 'cursor-pointer'} ${btnClass}">
+                    ${opt}
+                  </button>
+                `;
+              }).join('')}
+            </div>
+
+            ${isAnswered ? `
+              <div class="mt-3.5 ml-0 sm:ml-10 p-3 rounded-xl text-xs leading-relaxed ${isCorrect ? 'bg-emerald-50 text-emerald-800 border border-emerald-200' : 'bg-rose-50 text-rose-800 border border-rose-200'}">
+                <strong class="font-bold">${isCorrect ? '✓ Correct!' : '✗ Not quite.'}</strong> ${item.explanation}
+              </div>
+            ` : ''}
+          </div>
+        `;
+      }).join('');
+
+      updateQuizScore();
+    }
+
+    function answerQuiz(qIdx, oIdx) {
+      if (state.quizAnswers[qIdx] !== undefined) return;
+      state.quizAnswers[qIdx] = oIdx;
+      renderQuiz();
+    }
+
+    function updateQuizScore() {
+      const answeredCount = Object.keys(state.quizAnswers).length;
+      let score = 0;
+      QUIZ_QUESTIONS.forEach((item, idx) => {
+        if (state.quizAnswers[idx] === item.correct) score++;
+      });
+      document.getElementById('quiz-score').textContent = `${score} / ${QUIZ_QUESTIONS.length}`;
+
+      const banner = document.getElementById('quiz-complete-banner');
+      if (answeredCount === QUIZ_QUESTIONS.length) {
+        banner.classList.remove('hidden');
+        document.getElementById('quiz-complete-text').textContent = `You scored ${score} out of ${QUIZ_QUESTIONS.length} on workplace Marathi tenses.`;
+      } else {
+        banner.classList.add('hidden');
+      }
+    }
+
+    function resetQuiz() {
+      state.quizAnswers = {};
+      renderQuiz();
+    }
+  </script>
+</body>
+</html>
